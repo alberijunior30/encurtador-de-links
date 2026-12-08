@@ -31,18 +31,6 @@ Cada agente é um terminal Claude Code no canvas do Maestri, com um **papel** e 
 
 ### O fluxo de uma tarefa
 
-```mermaid
-flowchart LR
-    H([Humano]) -->|aprova a tarefa| P[Orchestrator]
-    P -->|maestri ask| A[Backend / Frontend / DevOps]
-    A -->|relatório| P
-    P -->|pede revisão| R[Reviewer]
-    R -->|REPROVADO: problemas| P
-    P -.->|devolve para corrigir| A
-    R -->|APROVADO + parecer| P
-    P -->|resumo + parecer| H
-```
-
 ![Fluxo de trabalho entre os agentes](docs/fluxo.png)
 
 *Fluxo de trabalho entre os agentes*
